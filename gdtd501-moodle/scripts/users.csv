@@ -1,0 +1,14 @@
+username,firstname,lastname,email,sysrole1,cohort1
+manager1,Arta,Krasniqi,manager1@gdtd501.local,manager,
+teacher1,Dren,Berisha,teacher1@gdtd501.local,,
+teacher2,Liria,Gashi,teacher2@gdtd501.local,,
+student01,Elira,Hoxha,student01@gdtd501.local,,gdtd501-blended
+student02,Besnik,Morina,student02@gdtd501.local,,gdtd501-blended
+student03,Ardita,Shala,student03@gdtd501.local,,gdtd501-blended
+student04,Valon,Rexhepi,student04@gdtd501.local,,gdtd501-blended
+student05,Drita,Bytyqi,student05@gdtd501.local,,gdtd501-blended
+student06,Agon,Kelmendi,student06@gdtd501.local,,gdtd501-mooc
+student07,Mimoza,Hasani,student07@gdtd501.local,,gdtd501-mooc
+student08,Florent,Ahmeti,student08@gdtd501.local,,gdtd501-mooc
+student09,Vjosa,Islami,student09@gdtd501.local,,gdtd501-mooc
+student10,Ilir,Dervishi,student10@gdtd501.local,,gdtd501-mooc

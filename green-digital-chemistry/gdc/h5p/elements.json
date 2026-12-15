@@ -1,0 +1,172 @@
+[
+ {
+  "file": "M1-01-learn-interactive-book.h5p",
+  "title": "Learn: Module 1 e-textbook (interactive book)",
+  "section": "Learn",
+  "source": "Module 1 e-textbook, sections 1.2.1-1.2.6.3, Tables 1.1-1.10",
+  "lo": "LO1-LO8",
+  "minutes": 90,
+  "graded": true,
+  "type": "H5P.InteractiveBook"
+ },
+ {
+  "file": "M1-02-explore-timeline.h5p",
+  "title": "Explore: Timeline - from Bhopal to prevention",
+  "section": "Explore",
+  "source": "Module 1 e-textbook 1.2.1, 1.2.3, 1.2.6.1, 1.2.6.3, case 1.3.1",
+  "lo": "LO4",
+  "minutes": 6,
+  "graded": false,
+  "type": "H5P.Timeline"
+ },
+ {
+  "file": "M1-03-explore-glossary-cards.h5p",
+  "title": "Explore: Glossary cards",
+  "section": "Explore",
+  "source": "Module 1 e-textbook 1.2.1, 1.2.2, Tables 1.4 and 1.7, key concepts",
+  "lo": "LO1, LO5",
+  "minutes": 8,
+  "graded": false,
+  "type": "H5P.Dialogcards"
+ },
+ {
+  "file": "M1-04-explore-dnd-hazard-exposure.h5p",
+  "title": "Explore: Hazard or exposure? (Task 1)",
+  "section": "Explore",
+  "source": "Module 1 e-textbook 1.2.1 (risk = hazard, exposure; Bhopal), Table 1.7; lab task 1",
+  "lo": "LO1, LO2",
+  "minutes": 6,
+  "graded": true,
+  "type": "H5P.DragQuestion"
+ },
+ {
+  "file": "M1-05-explore-dnd-waste-hierarchy.h5p",
+  "title": "Explore: Place the intervention on the waste hierarchy (Task 2)",
+  "section": "Explore",
+  "source": "Module 1 e-textbook Fig. 1.1 and case 1.3.1 (Pollution Prevention Act 1990); lab task 2",
+  "lo": "LO3, LO4",
+  "minutes": 6,
+  "graded": true,
+  "type": "H5P.DragQuestion"
+ },
+ {
+  "file": "M1-06-explore-hotspots-principles.h5p",
+  "title": "Explore: The twelve principles - synergies and tensions (Task 3)",
+  "section": "Explore",
+  "source": "Module 1 e-textbook Table 1.1, Fig. 1.3 and discussion question 1; lab task 3",
+  "lo": "LO4, LO1, LO7",
+  "minutes": 6,
+  "graded": false,
+  "type": "H5P.ImageHotspots"
+ },
+ {
+  "file": "M1-07-explore-blanks-metrics.h5p",
+  "title": "Explore: Practise the metrics - atom economy, E-factor, PMI (Task 4)",
+  "section": "Explore",
+  "source": "Module 1 e-textbook 1.2.2.2, Tables 1.3-1.4; lab task 4",
+  "lo": "LO5, LO4",
+  "minutes": 6,
+  "graded": true,
+  "type": "H5P.Blanks"
+ },
+ {
+  "file": "M1-08-explore-branching-solvents.h5p",
+  "title": "Explore: The Solvent Selection Challenge (Task 5)",
+  "section": "Explore",
+  "source": "Module 1 e-textbook 1.2.6 (Tables 1.6, 1.7, ionic liquids); lab task 5",
+  "lo": "LO6, LO5",
+  "minutes": 8,
+  "graded": true,
+  "type": "H5P.BranchingScenario"
+ },
+ {
+  "file": "M1-09-explore-accordion-redesigns.h5p",
+  "title": "Explore: Greener means cheaper? Three industrial redesigns (Task 6)",
+  "section": "Explore",
+  "source": "Module 1 e-textbook Table 1.10 (Bodner, 2017), 1.2.3; lab task 6",
+  "lo": "LO7, LO1, LO4",
+  "minutes": 5,
+  "graded": false,
+  "type": "H5P.Accordion"
+ },
+ {
+  "file": "M1-10-explore-mark-the-words.h5p",
+  "title": "Explore: Is it really green? Mark the unsupported claims (Task 7)",
+  "section": "Explore",
+  "source": "Module 1 e-textbook 1.2.6.1 (bio-based scepticism), 1.2.6.3 (greenwashing), discussion question 4; lab task 7",
+  "lo": "LO6, LO7, LO1",
+  "minutes": 4,
+  "graded": true,
+  "type": "H5P.MarkTheWords"
+ },
+ {
+  "file": "M1-11-check-question-set.h5p",
+  "title": "Check: Practice questions (LO2-LO8)",
+  "section": "Check",
+  "source": "Module 1 e-textbook 1.2.1-1.2.6",
+  "lo": "LO2-LO8",
+  "minutes": 8,
+  "graded": true,
+  "type": "H5P.QuestionSet"
+ },
+ {
+  "file": "M1-12-reflect-summary.h5p",
+  "title": "Reflect: Module 1 summary",
+  "section": "Reflect",
+  "source": "Module 1 e-textbook, Conclusion and reflection, Summary",
+  "lo": "LO1-LO8",
+  "minutes": 4,
+  "graded": true,
+  "type": "H5P.Summary"
+ },
+ {
+  "file": "M2-explore-dialog-cards.h5p",
+  "title": "M2 Explore: LCA and green solvents - key terms",
+  "section": "Explore",
+  "source": "M2 e-textbook (key definitions)",
+  "lo": "module outcomes",
+  "minutes": 6,
+  "graded": false,
+  "type": "H5P.Dialogcards"
+ },
+ {
+  "file": "M3-explore-dialog-cards.h5p",
+  "title": "M3 Explore: Green analytical chemistry - key terms",
+  "section": "Explore",
+  "source": "M3 e-textbook (key definitions)",
+  "lo": "module outcomes",
+  "minutes": 6,
+  "graded": false,
+  "type": "H5P.Dialogcards"
+ },
+ {
+  "file": "M4-explore-dialog-cards.h5p",
+  "title": "M4 Explore: Sensors, monitoring and automation - key terms",
+  "section": "Explore",
+  "source": "M4 e-textbook (key definitions)",
+  "lo": "module outcomes",
+  "minutes": 6,
+  "graded": false,
+  "type": "H5P.Dialogcards"
+ },
+ {
+  "file": "M5-explore-dialog-cards.h5p",
+  "title": "M5 Explore: AI and machine learning in chemistry - key terms",
+  "section": "Explore",
+  "source": "M5 e-textbook (key definitions)",
+  "lo": "module outcomes",
+  "minutes": 6,
+  "graded": false,
+  "type": "H5P.Dialogcards"
+ },
+ {
+  "file": "M6-explore-dialog-cards.h5p",
+  "title": "M6 Explore: Environmental surveillance - key terms",
+  "section": "Explore",
+  "source": "M6 e-textbook (key definitions)",
+  "lo": "module outcomes",
+  "minutes": 6,
+  "graded": false,
+  "type": "H5P.Dialogcards"
+ }
+]

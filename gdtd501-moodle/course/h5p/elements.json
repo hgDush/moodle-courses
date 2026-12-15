@@ -1,0 +1,134 @@
+[
+ {
+  "file": "01-engage-column.h5p",
+  "title": "Engage: What is digital governance? (warm-up)",
+  "section": "2. Engage",
+  "source": "MPT section 11 Engage; question bank set A (Q1-Q3); slide 1. Replaces the Interactive Video of the intro video, which is not part of this build.",
+  "gender": true,
+  "graded": false,
+  "type": "H5P.Column",
+  "minutes": 8,
+  "optional": false
+ },
+ {
+  "file": "02-explore-dialogcards.h5p",
+  "title": "Explore: 8 concept cards",
+  "section": "3. Explore",
+  "source": "Slides 6, 8, 9, 10, 15; C6 eTextbook 1.2.2; question Q5",
+  "gender": false,
+  "graded": false,
+  "type": "H5P.Dialogcards",
+  "minutes": 8,
+  "optional": false
+ },
+ {
+  "file": "03-explore-dragdrop-levels.h5p",
+  "title": "Explore: Three levels of change in consular services",
+  "section": "3. Explore",
+  "source": "Slide 6 (three levels, consular examples); questions Q1, Q4, Q14; eTextbook 1.2.1",
+  "gender": false,
+  "graded": true,
+  "type": "H5P.DragQuestion",
+  "minutes": 6,
+  "optional": false
+ },
+ {
+  "file": "04-explore-juxtaposition.h5p",
+  "title": "Explore: Two e-government portals - Estonia and Kosovo",
+  "section": "3. Explore",
+  "source": "MPT Explore phase (compare two e-government portals); own dated screenshots of eesti.ee and ekosova.rks-gov.net (15.12.2026); eTextbook 1.3",
+  "gender": false,
+  "graded": false,
+  "type": "H5P.ImageJuxtaposition",
+  "minutes": 6,
+  "optional": false
+ },
+ {
+  "file": "05-explain-coursepresentation.h5p",
+  "title": "Explain: Interactive lecture (24 slides)",
+  "section": "4. Explain",
+  "source": "M3_DigitalTransformationGlobalGovernance_Slides.pptx (24 slides); questions on slide 6 (Q4), 9 (Q6), 10 (Q2), 15 (EGDI limits, slide text), 16 (Q3)",
+  "gender": true,
+  "graded": true,
+  "type": "H5P.CoursePresentation",
+  "minutes": 25,
+  "optional": false
+ },
+ {
+  "file": "06-explain-sortparagraphs.h5p",
+  "title": "Explain: Milestones of global digital governance",
+  "section": "4. Explain",
+  "source": "Slide 11 (milestones 2003-05, 2006, 2014, 2020, 2024); question Q7",
+  "gender": false,
+  "graded": true,
+  "type": "H5P.SortParagraphs",
+  "minutes": 4,
+  "optional": false
+ },
+ {
+  "file": "07-explain-dragdrop-actors.h5p",
+  "title": "Explain: Who governs the digital domain? Actor map",
+  "section": "4. Explain",
+  "source": "Slide 10 (multistakeholder vs multilateral model); questions Q2, Q11",
+  "gender": false,
+  "graded": true,
+  "type": "H5P.DragQuestion",
+  "minutes": 5,
+  "optional": false
+ },
+ {
+  "file": "08-explain-imagehotspots-egdi.h5p",
+  "title": "Explain: The EGDI and its limits",
+  "section": "4. Explain",
+  "source": "Slide 15 (EGDI components and limits); C6 eTextbook 1.2.4-1.2.5 and Table 1.3 (Estonia and Albania 2024)",
+  "gender": true,
+  "graded": false,
+  "type": "H5P.ImageHotspots",
+  "minutes": 6,
+  "optional": false
+ },
+ {
+  "file": "09-explain-blanks-digitaldecade.h5p",
+  "title": "Explain: EU Digital Decade targets",
+  "section": "4. Explain",
+  "source": "Slide 13; C6 eTextbook Table 1.2 (Decision (EU) 2022/2481, Art. 4); question Q10",
+  "gender": true,
+  "graded": true,
+  "type": "H5P.Blanks",
+  "minutes": 4,
+  "optional": false
+ },
+ {
+  "file": "10-explain-questionset-checkpoint.h5p",
+  "title": "Explain: Checkpoint (Q4-Q7)",
+  "section": "4. Explain",
+  "source": "Question bank set B (Q4-Q7): practice, feedback after every answer",
+  "gender": false,
+  "graded": true,
+  "type": "H5P.QuestionSet",
+  "minutes": 8,
+  "optional": false
+ },
+ {
+  "file": "11-explain-interactivebook.h5p",
+  "title": "Explain: eTextbook chapter - Digital Transformation and Global Governance",
+  "section": "4. Explain",
+  "source": "M3_LectureText_eTextbook (C6 chapter), sections 1.2.1-1.4 with Tables 1.1-1.3 and Figure 1.1; one comprehension question per section",
+  "gender": true,
+  "graded": true,
+  "type": "H5P.InteractiveBook",
+  "minutes": 45,
+  "optional": true
+ },
+ {
+  "file": "12-elaborate-branching.h5p",
+  "title": "Elaborate: Digital by default - who is left out?",
+  "section": "5. Elaborate",
+  "source": "Slides 9, 14, 16; question Q12; X-Road case and lessons for Kosovo (eTextbook 1.3); eTextbook 1.2.4 (gender lens)",
+  "gender": true,
+  "graded": true,
+  "type": "H5P.BranchingScenario",
+  "minutes": 10,
+  "optional": false
+ }
+]

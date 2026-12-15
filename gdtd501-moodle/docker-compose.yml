@@ -1,0 +1,103 @@
+# GDTD-501 "Gender and Digital Transformation in Diplomacy" - Moodle 5.3 LTS stack
+# Services: caddy (HTTPS) -> nginx (static + routing) -> php (PHP-FPM 8.3)
+#           db (PostgreSQL 17), cron (admin/cli/cron.php every minute),
+#           mailpit (test SMTP), backup (daily DB dump + moodledata archive)
+# All secrets come from .env (never committed). Copy .env.example to .env first.
+
+name: gdtd501
+
+services:
+  caddy:
+    image: caddy:2.10-alpine
+    restart: unless-stopped
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+    environment:
+      SITE_HOST: ${SITE_HOST:-localhost}
+    volumes:
+      - ./docker/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - nginx
+
+  nginx:
+    build:
+      context: ./docker/moodle
+      target: web
+      args:
+        MOODLE_VERSION: ${MOODLE_VERSION:-v5.3.2}
+    restart: unless-stopped
+    depends_on:
+      - php
+
+  php:
+    build:
+      context: ./docker/moodle
+      target: php
+      args:
+        MOODLE_VERSION: ${MOODLE_VERSION:-v5.3.2}
+    image: gdtd501-moodle-php:${MOODLE_VERSION:-v5.3.2}
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - moodledata:/var/moodledata
+    depends_on:
+      db:
+        condition: service_healthy
+
+  cron:
+    image: gdtd501-moodle-php:${MOODLE_VERSION:-v5.3.2}
+    restart: unless-stopped
+    env_file: .env
+    user: www-data
+    # Runs Moodle cron once a minute, as the Moodle docs require.
+    # --keep-alive=0: one pass per run (otherwise cron.php keeps polling ~1 min and runs drift to ~2 min apart)
+    command: ["sh", "-c", "while true; do php /var/www/moodle/admin/cli/cron.php --keep-alive=0 >> /var/moodledata/cron.log 2>&1; sleep 60; done"]
+    volumes:
+      - moodledata:/var/moodledata
+    depends_on:
+      - php
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  mailpit:
+    image: axllent/mailpit:v1.27
+    restart: unless-stopped
+    ports:
+      - "${MAILPIT_UI_PORT:-8025}:8025"   # web inbox: http://localhost:8025
+
+  backup:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      PGPASSWORD: ${DB_PASSWORD}
+    entrypoint: ["/bin/sh", "/scripts/backup-loop.sh"]
+    volumes:
+      - ./docker/backup:/scripts:ro
+      - moodledata:/var/moodledata:ro
+      - ./backups:/backups
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  dbdata:
+  moodledata:
+  caddy_data:
+  caddy_config:

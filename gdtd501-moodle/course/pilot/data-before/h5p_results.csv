@@ -1,0 +1,381 @@
+participant,group,activity,item,correct,score,max,attempt_seconds,start,end
+P07,MOOC,"Explore: 8 concept cards","Cards viewed",1,1,1,672,1797233830,1797234502
+P01,Blended,"Explore: 8 concept cards","Cards viewed",1,1,1,480,1797233171,1797233651
+P01,Blended,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,480,1797232102,1797232582
+P01,Blended,"Engage: What is digital governance? (warm-up)",Q2,0,0,1,480,1797232102,1797232582
+P01,Blended,"Engage: What is digital governance? (warm-up)",Q3,1,1,1,480,1797232102,1797232582
+P02,Blended,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,432,1797234066,1797234498
+P02,Blended,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,432,1797234066,1797234498
+P02,Blended,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,432,1797234066,1797234498
+P02,Blended,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,432,1797234066,1797234498
+P02,Blended,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",1,1,1,432,1797234066,1797234498
+P02,Blended,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",0,0,1,432,1797234066,1797234498
+P02,Blended,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",1,1,1,432,1797234066,1797234498
+P01,Blended,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,360,1797233665,1797234025
+P01,Blended,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,360,1797233665,1797234025
+P01,Blended,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,360,1797233665,1797234025
+P01,Blended,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,360,1797233665,1797234025
+P01,Blended,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",1,1,1,360,1797233665,1797234025
+P01,Blended,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",0,0,1,360,1797233665,1797234025
+P01,Blended,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,360,1797233665,1797234025
+P03,Blended,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,432,1797232131,1797232563
+P03,Blended,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,432,1797232131,1797232563
+P03,Blended,"Engage: What is digital governance? (warm-up)",Q3,1,1,1,432,1797232131,1797232563
+P01,Blended,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,360,1797234007,1797234367
+P01,Blended,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1500,1797234358,1797235858
+P01,Blended,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",0,0,1,1500,1797234358,1797235858
+P01,Blended,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",1,1,1,1500,1797234358,1797235858
+P01,Blended,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",0,0,1,1500,1797234358,1797235858
+P01,Blended,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",0,0,1,1500,1797234358,1797235858
+P02,Blended,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,432,1797234429,1797234861
+P01,Blended,"Explain: Milestones of global digital governance","Sort: WSIS position",1,1,1,240,1797235834,1797236074
+P01,Blended,"Explain: Milestones of global digital governance","Sort: first IGF position",1,1,1,240,1797235834,1797236074
+P01,Blended,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",0,0,1,240,1797235834,1797236074
+P01,Blended,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",0,0,1,240,1797235834,1797236074
+P01,Blended,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",1,1,1,240,1797235834,1797236074
+P01,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",0,0,1,300,1797236032,1797236332
+P01,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",1,1,1,300,1797236032,1797236332
+P01,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",0,0,1,300,1797236032,1797236332
+P01,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",1,1,1,300,1797236032,1797236332
+P01,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,300,1797236032,1797236332
+P01,Blended,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,360,1797236314,1797236674
+P01,Blended,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",1,1,1,240,1797236674,1797236914
+P01,Blended,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",1,1,1,240,1797236674,1797236914
+P01,Blended,"Explain: EU Digital Decade targets","Blanks: women",1,1,1,240,1797236674,1797236914
+P01,Blended,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,240,1797236674,1797236914
+P02,Blended,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1800,1797235179,1797236979
+P02,Blended,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,1800,1797235179,1797236979
+P02,Blended,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",1,1,1,1800,1797235179,1797236979
+P02,Blended,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",1,1,1,1800,1797235179,1797236979
+P02,Blended,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",0,0,1,1800,1797235179,1797236979
+P01,Blended,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,480,1797236981,1797237461
+P01,Blended,"Explain: Checkpoint (Q4-Q7)",Q5,1,1,1,480,1797236981,1797237461
+P01,Blended,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,480,1797236981,1797237461
+P01,Blended,"Explain: Checkpoint (Q4-Q7)",Q7,0,0,1,480,1797236981,1797237461
+P01,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",1,1,1,2700,1797237407,1797240107
+P01,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",1,1,1,2700,1797237407,1797240107
+P01,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",1,1,1,2700,1797237407,1797240107
+P01,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",0,0,1,2700,1797237407,1797240107
+P01,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",0,0,1,2700,1797237407,1797240107
+P01,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",0,0,1,2700,1797237407,1797240107
+P01,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",1,1,1,2700,1797237407,1797240107
+P03,Blended,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",1,1,1,216,1797236361,1797236577
+P03,Blended,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",1,1,1,216,1797236361,1797236577
+P03,Blended,"Explain: EU Digital Decade targets","Blanks: women",0,0,1,216,1797236361,1797236577
+P03,Blended,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,216,1797236361,1797236577
+P02,Blended,"Explain: Milestones of global digital governance","Sort: WSIS position",1,1,1,288,1797236979,1797237267
+P02,Blended,"Explain: Milestones of global digital governance","Sort: first IGF position",1,1,1,288,1797236979,1797237267
+P02,Blended,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",1,1,1,288,1797236979,1797237267
+P02,Blended,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",1,1,1,288,1797236979,1797237267
+P02,Blended,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",0,0,1,288,1797236979,1797237267
+P01,Blended,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",1,1,1,600,1797240023,1797240623
+P02,Blended,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,576,1797232241,1797232817
+P02,Blended,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,576,1797232241,1797232817
+P02,Blended,"Engage: What is digital governance? (warm-up)",Q3,1,1,1,576,1797232241,1797232817
+P02,Blended,"Explore: 8 concept cards","Cards viewed",1,1,1,576,1797233468,1797234044
+P02,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",1,1,1,360,1797237281,1797237641
+P02,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",1,1,1,360,1797237281,1797237641
+P02,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",0,0,1,360,1797237281,1797237641
+P02,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",0,0,1,360,1797237281,1797237641
+P02,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,360,1797237281,1797237641
+P03,Blended,"Explore: 8 concept cards","Cards viewed",1,1,1,432,1797233000,1797233432
+P02,Blended,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,432,1797237619,1797238051
+P02,Blended,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",0,0,1,288,1797238008,1797238296
+P02,Blended,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",0,0,1,288,1797238008,1797238296
+P02,Blended,"Explain: EU Digital Decade targets","Blanks: women",1,1,1,288,1797238008,1797238296
+P02,Blended,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,288,1797238008,1797238296
+P02,Blended,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,576,1797238342,1797238918
+P02,Blended,"Explain: Checkpoint (Q4-Q7)",Q5,1,1,1,576,1797238342,1797238918
+P02,Blended,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,576,1797238342,1797238918
+P02,Blended,"Explain: Checkpoint (Q4-Q7)",Q7,1,1,1,576,1797238342,1797238918
+P02,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",1,1,1,3240,1797238335,1797241575
+P02,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",1,1,1,3240,1797238335,1797241575
+P02,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",1,1,1,3240,1797238335,1797241575
+P02,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",1,1,1,3240,1797238335,1797241575
+P02,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",1,1,1,3240,1797238335,1797241575
+P02,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",0,0,1,3240,1797238335,1797241575
+P02,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",1,1,1,3240,1797238335,1797241575
+P03,Blended,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,324,1797233432,1797233756
+P03,Blended,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,324,1797233432,1797233756
+P03,Blended,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,324,1797233432,1797233756
+P03,Blended,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,324,1797233432,1797233756
+P03,Blended,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",0,0,1,324,1797233432,1797233756
+P03,Blended,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",1,1,1,324,1797233432,1797233756
+P03,Blended,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,324,1797233432,1797233756
+P05,Blended,"Explore: 8 concept cards","Cards viewed",1,1,1,528,1797233043,1797233571
+P02,Blended,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",0,0,1,720,1797241719,1797242439
+P03,Blended,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,324,1797233694,1797234018
+P03,Blended,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1350,1797234242,1797235592
+P03,Blended,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,1350,1797234242,1797235592
+P03,Blended,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",1,1,1,1350,1797234242,1797235592
+P03,Blended,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",1,1,1,1350,1797234242,1797235592
+P03,Blended,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",1,1,1,1350,1797234242,1797235592
+P03,Blended,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,432,1797236590,1797237022
+P03,Blended,"Explain: Checkpoint (Q4-Q7)",Q5,1,1,1,432,1797236590,1797237022
+P03,Blended,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,432,1797236590,1797237022
+P03,Blended,"Explain: Checkpoint (Q4-Q7)",Q7,1,1,1,432,1797236590,1797237022
+P03,Blended,"Explain: Milestones of global digital governance","Sort: WSIS position",1,1,1,216,1797235596,1797235812
+P03,Blended,"Explain: Milestones of global digital governance","Sort: first IGF position",1,1,1,216,1797235596,1797235812
+P03,Blended,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",0,0,1,216,1797235596,1797235812
+P03,Blended,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",0,0,1,216,1797235596,1797235812
+P03,Blended,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",1,1,1,216,1797235596,1797235812
+P03,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",1,1,1,270,1797235785,1797236055
+P03,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",1,1,1,270,1797235785,1797236055
+P03,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",1,1,1,270,1797235785,1797236055
+P03,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",1,1,1,270,1797235785,1797236055
+P03,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,270,1797235785,1797236055
+P03,Blended,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,324,1797236013,1797236337
+P03,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",1,1,1,2430,1797237168,1797239598
+P03,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",1,1,1,2430,1797237168,1797239598
+P03,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",1,1,1,2430,1797237168,1797239598
+P03,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",0,0,1,2430,1797237168,1797239598
+P03,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",1,1,1,2430,1797237168,1797239598
+P03,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",0,0,1,2430,1797237168,1797239598
+P03,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",1,1,1,2430,1797237168,1797239598
+P04,Blended,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,468,1797234286,1797234754
+P04,Blended,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,468,1797234286,1797234754
+P04,Blended,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",0,0,1,468,1797234286,1797234754
+P04,Blended,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,468,1797234286,1797234754
+P04,Blended,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",0,0,1,468,1797234286,1797234754
+P04,Blended,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",0,0,1,468,1797234286,1797234754
+P04,Blended,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,468,1797234286,1797234754
+P03,Blended,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",1,1,1,540,1797239533,1797240073
+P04,Blended,"Engage: What is digital governance? (warm-up)",Q1,0,0,1,624,1797232359,1797232983
+P04,Blended,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,624,1797232359,1797232983
+P04,Blended,"Engage: What is digital governance? (warm-up)",Q3,0,0,1,624,1797232359,1797232983
+P04,Blended,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,468,1797234679,1797235147
+P04,Blended,"Explore: 8 concept cards","Cards viewed",1,1,1,624,1797233634,1797234258
+P05,Blended,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,396,1797236689,1797237085
+P04,Blended,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1950,1797235028,1797236978
+P04,Blended,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",0,0,1,1950,1797235028,1797236978
+P05,Blended,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,528,1797232120,1797232648
+P05,Blended,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,528,1797232120,1797232648
+P05,Blended,"Engage: What is digital governance? (warm-up)",Q3,1,1,1,528,1797232120,1797232648
+P05,Blended,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,396,1797233516,1797233912
+P05,Blended,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,396,1797233516,1797233912
+P05,Blended,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,396,1797233516,1797233912
+P05,Blended,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,396,1797233516,1797233912
+P05,Blended,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",1,1,1,396,1797233516,1797233912
+P05,Blended,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",1,1,1,396,1797233516,1797233912
+P05,Blended,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,396,1797233516,1797233912
+P05,Blended,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,396,1797233884,1797234280
+P05,Blended,"Explain: Milestones of global digital governance","Sort: WSIS position",0,0,1,264,1797236044,1797236308
+P05,Blended,"Explain: Milestones of global digital governance","Sort: first IGF position",1,1,1,264,1797236044,1797236308
+P05,Blended,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",1,1,1,264,1797236044,1797236308
+P05,Blended,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",1,1,1,264,1797236044,1797236308
+P05,Blended,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",0,0,1,264,1797236044,1797236308
+P05,Blended,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1650,1797234420,1797236070
+P05,Blended,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,1650,1797234420,1797236070
+P05,Blended,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",0,0,1,1650,1797234420,1797236070
+P05,Blended,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",1,1,1,1650,1797234420,1797236070
+P05,Blended,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",1,1,1,1650,1797234420,1797236070
+P05,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",0,0,1,330,1797236311,1797236641
+P05,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",0,0,1,330,1797236311,1797236641
+P05,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",0,0,1,330,1797236311,1797236641
+P05,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",1,1,1,330,1797236311,1797236641
+P05,Blended,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,330,1797236311,1797236641
+P05,Blended,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,528,1797237304,1797237832
+P05,Blended,"Explain: Checkpoint (Q4-Q7)",Q5,1,1,1,528,1797237304,1797237832
+P05,Blended,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,528,1797237304,1797237832
+P05,Blended,"Explain: Checkpoint (Q4-Q7)",Q7,1,1,1,528,1797237304,1797237832
+P05,Blended,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",1,1,1,264,1797237119,1797237383
+P05,Blended,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",1,1,1,264,1797237119,1797237383
+P05,Blended,"Explain: EU Digital Decade targets","Blanks: women",1,1,1,264,1797237119,1797237383
+P05,Blended,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,264,1797237119,1797237383
+P05,Blended,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",1,1,1,660,1797240974,1797241634
+P05,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",1,1,1,2970,1797237951,1797240921
+P05,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",1,1,1,2970,1797237951,1797240921
+P05,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",0,0,1,2970,1797237951,1797240921
+P05,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",1,1,1,2970,1797237951,1797240921
+P05,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",1,1,1,2970,1797237951,1797240921
+P05,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",1,1,1,2970,1797237951,1797240921
+P05,Blended,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",1,1,1,2970,1797237951,1797240921
+P06,MOOC,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,480,1797232145,1797232625
+P06,MOOC,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,480,1797232145,1797232625
+P06,MOOC,"Engage: What is digital governance? (warm-up)",Q3,1,1,1,480,1797232145,1797232625
+P06,MOOC,"Explore: 8 concept cards","Cards viewed",1,1,1,480,1797233102,1797233582
+P06,MOOC,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,360,1797233589,1797233949
+P06,MOOC,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,360,1797233589,1797233949
+P06,MOOC,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,360,1797233589,1797233949
+P06,MOOC,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,360,1797233589,1797233949
+P06,MOOC,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",0,0,1,360,1797233589,1797233949
+P06,MOOC,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",1,1,1,360,1797233589,1797233949
+P06,MOOC,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,360,1797233589,1797233949
+P06,MOOC,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,360,1797233935,1797234295
+P06,MOOC,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1500,1797234422,1797235922
+P06,MOOC,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,1500,1797234422,1797235922
+P06,MOOC,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",1,1,1,1500,1797234422,1797235922
+P06,MOOC,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",1,1,1,1500,1797234422,1797235922
+P06,MOOC,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",1,1,1,1500,1797234422,1797235922
+P06,MOOC,"Explain: Milestones of global digital governance","Sort: WSIS position",1,1,1,240,1797235917,1797236157
+P06,MOOC,"Explain: Milestones of global digital governance","Sort: first IGF position",1,1,1,240,1797235917,1797236157
+P06,MOOC,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",0,0,1,240,1797235917,1797236157
+P06,MOOC,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",0,0,1,240,1797235917,1797236157
+P06,MOOC,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",1,1,1,240,1797235917,1797236157
+P06,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",1,1,1,300,1797236130,1797236430
+P06,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",1,1,1,300,1797236130,1797236430
+P06,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",1,1,1,300,1797236130,1797236430
+P06,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",1,1,1,300,1797236130,1797236430
+P06,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,300,1797236130,1797236430
+P06,MOOC,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,360,1797236477,1797236837
+P06,MOOC,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",1,1,1,240,1797236827,1797237067
+P06,MOOC,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",0,0,1,240,1797236827,1797237067
+P06,MOOC,"Explain: EU Digital Decade targets","Blanks: women",1,1,1,240,1797236827,1797237067
+P06,MOOC,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,240,1797236827,1797237067
+P07,MOOC,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,672,1797232380,1797233052
+P07,MOOC,"Engage: What is digital governance? (warm-up)",Q2,0,0,1,672,1797232380,1797233052
+P07,MOOC,"Engage: What is digital governance? (warm-up)",Q3,0,0,1,672,1797232380,1797233052
+P06,MOOC,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,480,1797237129,1797237609
+P06,MOOC,"Explain: Checkpoint (Q4-Q7)",Q5,1,1,1,480,1797237129,1797237609
+P06,MOOC,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,480,1797237129,1797237609
+P06,MOOC,"Explain: Checkpoint (Q4-Q7)",Q7,0,0,1,480,1797237129,1797237609
+P07,MOOC,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,503,1797234437,1797234940
+P07,MOOC,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,503,1797234437,1797234940
+P07,MOOC,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,503,1797234437,1797234940
+P07,MOOC,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,503,1797234437,1797234940
+P07,MOOC,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",0,0,1,503,1797234437,1797234940
+P07,MOOC,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",1,1,1,503,1797234437,1797234940
+P07,MOOC,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,503,1797234437,1797234940
+P08,MOOC,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1200,1797233861,1797235061
+P08,MOOC,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,1200,1797233861,1797235061
+P08,MOOC,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",0,0,1,1200,1797233861,1797235061
+P08,MOOC,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",0,0,1,1200,1797233861,1797235061
+P08,MOOC,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",1,1,1,1200,1797233861,1797235061
+P06,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",1,1,1,2700,1797237609,1797240309
+P06,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",1,1,1,2700,1797237609,1797240309
+P06,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",1,1,1,2700,1797237609,1797240309
+P06,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",1,1,1,2700,1797237609,1797240309
+P06,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",1,1,1,2700,1797237609,1797240309
+P06,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",1,1,1,2700,1797237609,1797240309
+P06,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",1,1,1,2700,1797237609,1797240309
+P07,MOOC,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,503,1797234926,1797235429
+P07,MOOC,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,2100,1797236011,1797238111
+P07,MOOC,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,2100,1797236011,1797238111
+P07,MOOC,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",1,1,1,2100,1797236011,1797238111
+P07,MOOC,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",0,0,1,2100,1797236011,1797238111
+P07,MOOC,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",0,0,1,2100,1797236011,1797238111
+P06,MOOC,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",1,1,1,600,1797240327,1797240927
+P07,MOOC,"Explain: Milestones of global digital governance","Sort: WSIS position",0,0,1,336,1797238124,1797238460
+P07,MOOC,"Explain: Milestones of global digital governance","Sort: first IGF position",0,0,1,336,1797238124,1797238460
+P07,MOOC,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",0,0,1,336,1797238124,1797238460
+P07,MOOC,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",0,0,1,336,1797238124,1797238460
+P07,MOOC,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",1,1,1,336,1797238124,1797238460
+P07,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",1,1,1,420,1797238380,1797238800
+P07,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",0,0,1,420,1797238380,1797238800
+P07,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",0,0,1,420,1797238380,1797238800
+P07,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",1,1,1,420,1797238380,1797238800
+P07,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,420,1797238380,1797238800
+P08,MOOC,"Explain: Milestones of global digital governance","Sort: WSIS position",1,1,1,192,1797235080,1797235272
+P08,MOOC,"Explain: Milestones of global digital governance","Sort: first IGF position",1,1,1,192,1797235080,1797235272
+P08,MOOC,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",1,1,1,192,1797235080,1797235272
+P08,MOOC,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",1,1,1,192,1797235080,1797235272
+P08,MOOC,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",1,1,1,192,1797235080,1797235272
+P07,MOOC,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,503,1797238705,1797239208
+P07,MOOC,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",0,0,1,336,1797239245,1797239581
+P07,MOOC,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",1,1,1,336,1797239245,1797239581
+P07,MOOC,"Explain: EU Digital Decade targets","Blanks: women",1,1,1,336,1797239245,1797239581
+P07,MOOC,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,336,1797239245,1797239581
+P07,MOOC,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,672,1797239507,1797240179
+P07,MOOC,"Explain: Checkpoint (Q4-Q7)",Q5,0,0,1,672,1797239507,1797240179
+P07,MOOC,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,672,1797239507,1797240179
+P07,MOOC,"Explain: Checkpoint (Q4-Q7)",Q7,1,1,1,672,1797239507,1797240179
+P07,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",0,0,1,3779,1797240293,1797244072
+P07,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",0,0,1,3779,1797240293,1797244072
+P07,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",1,1,1,3779,1797240293,1797244072
+P07,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",1,1,1,3779,1797240293,1797244072
+P07,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",0,0,1,3779,1797240293,1797244072
+P07,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",1,1,1,3779,1797240293,1797244072
+P07,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",0,0,1,3779,1797240293,1797244072
+P08,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",1,1,1,240,1797235308,1797235548
+P08,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",1,1,1,240,1797235308,1797235548
+P08,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",1,1,1,240,1797235308,1797235548
+P08,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",1,1,1,240,1797235308,1797235548
+P08,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,240,1797235308,1797235548
+P09,MOOC,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,540,1797234760,1797235300
+P07,MOOC,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",1,1,1,840,1797244156,1797244996
+P08,MOOC,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,384,1797231849,1797232233
+P08,MOOC,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,384,1797231849,1797232233
+P08,MOOC,"Engage: What is digital governance? (warm-up)",Q3,1,1,1,384,1797231849,1797232233
+P08,MOOC,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,288,1797235496,1797235784
+P08,MOOC,"Explore: 8 concept cards","Cards viewed",1,1,1,384,1797232677,1797233061
+P08,MOOC,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,288,1797233067,1797233355
+P08,MOOC,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,288,1797233067,1797233355
+P08,MOOC,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,288,1797233067,1797233355
+P08,MOOC,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",0,0,1,288,1797233067,1797233355
+P08,MOOC,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",1,1,1,288,1797233067,1797233355
+P08,MOOC,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",1,1,1,288,1797233067,1797233355
+P08,MOOC,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,288,1797233067,1797233355
+P08,MOOC,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,288,1797233297,1797233585
+P08,MOOC,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",1,1,1,192,1797235799,1797235991
+P08,MOOC,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",0,0,1,192,1797235799,1797235991
+P08,MOOC,"Explain: EU Digital Decade targets","Blanks: women",1,1,1,192,1797235799,1797235991
+P08,MOOC,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,192,1797235799,1797235991
+P08,MOOC,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,384,1797235945,1797236329
+P08,MOOC,"Explain: Checkpoint (Q4-Q7)",Q5,1,1,1,384,1797235945,1797236329
+P08,MOOC,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,384,1797235945,1797236329
+P08,MOOC,"Explain: Checkpoint (Q4-Q7)",Q7,1,1,1,384,1797235945,1797236329
+P08,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",1,1,1,2160,1797236631,1797238791
+P08,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",1,1,1,2160,1797236631,1797238791
+P08,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",1,1,1,2160,1797236631,1797238791
+P08,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",1,1,1,2160,1797236631,1797238791
+P08,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",1,1,1,2160,1797236631,1797238791
+P08,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",1,1,1,2160,1797236631,1797238791
+P08,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",1,1,1,2160,1797236631,1797238791
+P09,MOOC,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,2250,1797235329,1797237579
+P09,MOOC,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,2250,1797235329,1797237579
+P10,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: IGF",0,0,1,330,1797236945,1797237275
+P10,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Technical bodies",1,1,1,330,1797236945,1797237275
+P10,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: ITU",0,0,1,330,1797236945,1797237275
+P10,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: UN General Assembly resolutions",0,0,1,330,1797236945,1797237275
+P10,MOOC,"Explain: Who governs the digital domain? Actor map","DnD actors: Global Digital Compact",1,1,1,330,1797236945,1797237275
+P08,MOOC,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",1,1,1,480,1797238834,1797239314
+P09,MOOC,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,720,1797232422,1797233142
+P09,MOOC,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,720,1797232422,1797233142
+P09,MOOC,"Engage: What is digital governance? (warm-up)",Q3,1,1,1,720,1797232422,1797233142
+P10,MOOC,"Engage: What is digital governance? (warm-up)",Q1,1,1,1,528,1797232183,1797232711
+P10,MOOC,"Engage: What is digital governance? (warm-up)",Q2,1,1,1,528,1797232183,1797232711
+P10,MOOC,"Engage: What is digital governance? (warm-up)",Q3,0,0,1,528,1797232183,1797232711
+P09,MOOC,"Explore: 8 concept cards","Cards viewed",1,1,1,720,1797233651,1797234371
+P09,MOOC,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",1,1,1,540,1797234312,1797234852
+P09,MOOC,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,540,1797234312,1797234852
+P09,MOOC,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,540,1797234312,1797234852
+P09,MOOC,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",0,0,1,540,1797234312,1797234852
+P09,MOOC,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",0,0,1,540,1797234312,1797234852
+P09,MOOC,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",0,0,1,540,1797234312,1797234852
+P09,MOOC,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,540,1797234312,1797234852
+P10,MOOC,"Explore: 8 concept cards","Cards viewed",1,1,1,528,1797233168,1797233696
+P10,MOOC,"Elaborate: Digital by default - who is left out?","Branching: inclusive path chosen",1,1,1,660,1797240980,1797241640
+P10,MOOC,"Explore: Three levels of change in consular services","DnD levels: Scanning paper visa forms into PDF files",0,0,1,396,1797233629,1797234025
+P10,MOOC,"Explore: Three levels of change in consular services","DnD levels: Digitising the ministry's paper archives",1,1,1,396,1797233629,1797234025
+P10,MOOC,"Explore: Three levels of change in consular services","DnD levels: Online visa application processed digitally",1,1,1,396,1797233629,1797234025
+P10,MOOC,"Explore: Three levels of change in consular services","DnD levels: Consular appointments booked online with status tracking",1,1,1,396,1797233629,1797234025
+P10,MOOC,"Explore: Three levels of change in consular services","DnD levels: Visa fees paid by card in the online application",1,1,1,396,1797233629,1797234025
+P10,MOOC,"Explore: Three levels of change in consular services","DnD levels: Ministry redesigns all consular services as one platform",1,1,1,396,1797233629,1797234025
+P10,MOOC,"Explore: Three levels of change in consular services","DnD levels: Services re-use data the state already holds (once-only)",0,0,1,396,1797233629,1797234025
+P10,MOOC,"Explore: Two e-government portals - Estonia and Kosovo","Portals compared",1,1,1,396,1797234037,1797234433
+P10,MOOC,"Explain: The EGDI and its limits","Hotspots opened",1,1,1,396,1797237216,1797237612
+P10,MOOC,"Explain: Interactive lecture (24 slides)","Slide 6 check (Q4)",1,1,1,1650,1797235014,1797236664
+P10,MOOC,"Explain: Interactive lecture (24 slides)","Slide 9 check (Q6)",1,1,1,1650,1797235014,1797236664
+P10,MOOC,"Explain: Interactive lecture (24 slides)","Slide 10 check (Q2)",1,1,1,1650,1797235014,1797236664
+P10,MOOC,"Explain: Interactive lecture (24 slides)","Slide 15 check (EGDI limits)",1,1,1,1650,1797235014,1797236664
+P10,MOOC,"Explain: Interactive lecture (24 slides)","Slide 16 check (Q3)",0,0,1,1650,1797235014,1797236664
+P10,MOOC,"Explain: Milestones of global digital governance","Sort: WSIS position",1,1,1,264,1797236688,1797236952
+P10,MOOC,"Explain: Milestones of global digital governance","Sort: first IGF position",1,1,1,264,1797236688,1797236952
+P10,MOOC,"Explain: Milestones of global digital governance","Sort: OECD Recommendation position",0,0,1,264,1797236688,1797236952
+P10,MOOC,"Explain: Milestones of global digital governance","Sort: UN Roadmap position",0,0,1,264,1797236688,1797236952
+P10,MOOC,"Explain: Milestones of global digital governance","Sort: Global Digital Compact position",0,0,1,264,1797236688,1797236952
+P10,MOOC,"Explain: EU Digital Decade targets","Blanks: 80% basic digital skills",1,1,1,264,1797237609,1797237873
+P10,MOOC,"Explain: EU Digital Decade targets","Blanks: 20 million ICT specialists",1,1,1,264,1797237609,1797237873
+P10,MOOC,"Explain: EU Digital Decade targets","Blanks: women",0,0,1,264,1797237609,1797237873
+P10,MOOC,"Explain: EU Digital Decade targets","Blanks: 100% key public services",1,1,1,264,1797237609,1797237873
+P10,MOOC,"Explain: Checkpoint (Q4-Q7)",Q4,1,1,1,528,1797237931,1797238459
+P10,MOOC,"Explain: Checkpoint (Q4-Q7)",Q5,1,1,1,528,1797237931,1797238459
+P10,MOOC,"Explain: Checkpoint (Q4-Q7)",Q6,1,1,1,528,1797237931,1797238459
+P10,MOOC,"Explain: Checkpoint (Q4-Q7)",Q7,1,1,1,528,1797237931,1797238459
+P10,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.1",0,0,1,2970,1797237924,1797240894
+P10,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.2",0,0,1,2970,1797237924,1797240894
+P10,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.3",1,1,1,2970,1797237924,1797240894
+P10,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.4",1,1,1,2970,1797237924,1797240894
+P10,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.2.5",0,0,1,2970,1797237924,1797240894
+P10,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.3",1,1,1,2970,1797237924,1797240894
+P10,MOOC,"Explain: eTextbook chapter - Digital Transformation and Global Governance","Book check 1.4",1,1,1,2970,1797237924,1797240894

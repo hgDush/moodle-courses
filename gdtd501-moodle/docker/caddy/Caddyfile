@@ -1,0 +1,9 @@
+# HTTPS reverse proxy.
+# For "localhost" Caddy issues a certificate from its own local CA (self-signed test system).
+# For a real domain, set SITE_HOST=moodle.example.org in .env and Caddy gets a Let's Encrypt cert.
+{$SITE_HOST} {
+	encode gzip
+	reverse_proxy nginx:80 {
+		header_up X-Forwarded-Proto https
+	}
+}

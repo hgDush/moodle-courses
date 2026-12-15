@@ -1,0 +1,10 @@
+# secrets and local data
+.env
+**/.env
+gdc-logins.txt
+*.log
+backups/
+tools-local/
+caddy-root.crt
+*.zip
+

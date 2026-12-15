@@ -1,0 +1,201 @@
+participant,group,cmid,phase,activity,state,time
+P06,MOOC,165,"7. Closing","Results form",1,1797248057
+P06,MOOC,166,"7. Closing","Micro-credential: Digital Transformation and Global Governance",1,1797248201
+P03,Blended,164,"6. Evaluate","Reflection: transfer to your own country",2,1797326720
+P07,MOOC,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797232096
+P07,MOOC,156,"1. Introduction","Expectations survey",1,1797232353
+P09,MOOC,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797235300
+P07,MOOC,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797233052
+P07,MOOC,157,"2. Engage","Opening question: which public service did you last use online?",1,1797233622
+P07,MOOC,158,"3. Explore","Association cloud: digital governance",1,1797233783
+P07,MOOC,170,"3. Explore","Explore: 8 concept cards",1,1797234502
+P07,MOOC,171,"3. Explore","Explore: Three levels of change in consular services",1,1797234940
+P05,Blended,160,"5. Elaborate","Practical task: Digital Governance Comparison Brief (Blended)",2,1797326721
+P07,MOOC,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797235429
+P09,MOOC,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797235599
+P07,MOOC,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797235822
+P07,MOOC,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797238111
+P07,MOOC,174,"4. Explain","Explain: Milestones of global digital governance",1,1797238460
+P07,MOOC,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797238800
+P07,MOOC,176,"4. Explain","Explain: The EGDI and its limits",1,1797239208
+P07,MOOC,177,"4. Explain","Explain: EU Digital Decade targets",1,1797239581
+P07,MOOC,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797240179
+P07,MOOC,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797244072
+P07,MOOC,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797244996
+P09,MOOC,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797237579
+P08,MOOC,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797231811
+P08,MOOC,156,"1. Introduction","Expectations survey",1,1797231926
+P08,MOOC,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232233
+P08,MOOC,157,"2. Engage","Opening question: which public service did you last use online?",1,1797232518
+P08,MOOC,158,"3. Explore","Association cloud: digital governance",1,1797232616
+P05,Blended,164,"6. Evaluate","Reflection: transfer to your own country",2,1797326721
+P08,MOOC,170,"3. Explore","Explore: 8 concept cards",1,1797233061
+P08,MOOC,171,"3. Explore","Explore: Three levels of change in consular services",1,1797233355
+P10,MOOC,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797231996
+P08,MOOC,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797233585
+P08,MOOC,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797233789
+P08,MOOC,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797235061
+P08,MOOC,174,"4. Explain","Explain: Milestones of global digital governance",1,1797235272
+P08,MOOC,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797235548
+P10,MOOC,156,"1. Introduction","Expectations survey",1,1797232220
+P08,MOOC,176,"4. Explain","Explain: The EGDI and its limits",1,1797235784
+P08,MOOC,177,"4. Explain","Explain: EU Digital Decade targets",1,1797235991
+P08,MOOC,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797236329
+P08,MOOC,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797238791
+P08,MOOC,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797239314
+P08,MOOC,168,"6. Evaluate","Final test: Digital Transformation, Frameworks & Indicators",2,1797244486
+P08,MOOC,165,"7. Closing","Results form",1,1797244845
+P08,MOOC,166,"7. Closing","Micro-credential: Digital Transformation and Global Governance",1,1797244948
+P06,MOOC,161,"5. Elaborate","Practical task: Digital Governance Comparison Brief (MOOC variant)",2,1797326722
+P09,MOOC,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797232091
+P09,MOOC,156,"1. Introduction","Expectations survey",1,1797232364
+P10,MOOC,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232711
+P09,MOOC,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797233142
+P09,MOOC,157,"2. Engage","Opening question: which public service did you last use online?",1,1797233612
+P09,MOOC,158,"3. Explore","Association cloud: digital governance",1,1797233788
+P09,MOOC,170,"3. Explore","Explore: 8 concept cards",1,1797234371
+P09,MOOC,171,"3. Explore","Explore: Three levels of change in consular services",1,1797234852
+P10,MOOC,157,"2. Engage","Opening question: which public service did you last use online?",1,1797233131
+P10,MOOC,158,"3. Explore","Association cloud: digital governance",1,1797233258
+P06,MOOC,164,"6. Evaluate","Reflection: transfer to your own country",2,1797326722
+P10,MOOC,170,"3. Explore","Explore: 8 concept cards",1,1797233696
+P10,MOOC,171,"3. Explore","Explore: Three levels of change in consular services",1,1797234025
+P07,MOOC,161,"5. Elaborate","Practical task: Digital Governance Comparison Brief (MOOC variant)",2,1797326723
+P10,MOOC,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797234433
+P08,MOOC,161,"5. Elaborate","Practical task: Digital Governance Comparison Brief (MOOC variant)",2,1797326724
+P10,MOOC,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797234684
+P10,MOOC,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797236664
+P10,MOOC,174,"4. Explain","Explain: Milestones of global digital governance",1,1797236952
+P10,MOOC,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797237275
+P08,MOOC,164,"6. Evaluate","Reflection: transfer to your own country",2,1797326724
+P10,MOOC,176,"4. Explain","Explain: The EGDI and its limits",1,1797237612
+P10,MOOC,177,"4. Explain","Explain: EU Digital Decade targets",1,1797237873
+P10,MOOC,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797238459
+P10,MOOC,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797240894
+P10,MOOC,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797241640
+P10,MOOC,168,"6. Evaluate","Final test: Digital Transformation, Frameworks & Indicators",3,1797249279
+P10,MOOC,165,"7. Closing","Results form",1,1797249770
+P10,MOOC,161,"5. Elaborate","Practical task: Digital Governance Comparison Brief (MOOC variant)",2,1797326725
+P10,MOOC,166,"7. Closing","Micro-credential: Digital Transformation and Global Governance",1,1797249893
+P01,Blended,160,"5. Elaborate","Practical task: Digital Governance Comparison Brief (Blended)",2,1797326715
+P01,Blended,164,"6. Evaluate","Reflection: transfer to your own country",2,1797326716
+P02,Blended,160,"5. Elaborate","Practical task: Digital Governance Comparison Brief (Blended)",2,1797326718
+P02,Blended,164,"6. Evaluate","Reflection: transfer to your own country",2,1797326718
+P03,Blended,160,"5. Elaborate","Practical task: Digital Governance Comparison Brief (Blended)",2,1797326719
+P10,MOOC,164,"6. Evaluate","Reflection: transfer to your own country",2,1797326726
+P01,Blended,177,"4. Explain","Explain: EU Digital Decade targets",1,1797236914
+P01,Blended,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797231948
+P01,Blended,156,"1. Introduction","Expectations survey",1,1797232112
+P01,Blended,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797237461
+P01,Blended,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232582
+P01,Blended,157,"2. Engage","Opening question: which public service did you last use online?",1,1797232946
+P01,Blended,158,"3. Explore","Association cloud: digital governance",1,1797233080
+P01,Blended,170,"3. Explore","Explore: 8 concept cards",1,1797233651
+P01,Blended,171,"3. Explore","Explore: Three levels of change in consular services",1,1797234025
+P01,Blended,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797240107
+P01,Blended,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797234367
+P01,Blended,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797234643
+P01,Blended,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797235858
+P01,Blended,174,"4. Explain","Explain: Milestones of global digital governance",1,1797236074
+P01,Blended,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797236332
+P01,Blended,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797240623
+P01,Blended,176,"4. Explain","Explain: The EGDI and its limits",1,1797236674
+P01,Blended,162,"5. Elaborate","In class: guided data exercise (pairs)",1,1797255335
+P01,Blended,163,"5. Elaborate","In class: structured debate",1,1797256847
+P01,Blended,168,"6. Evaluate","Final test: Digital Transformation, Frameworks & Indicators",2,1797257618
+P01,Blended,165,"7. Closing","Results form",1,1797258089
+P03,Blended,171,"3. Explore","Explore: Three levels of change in consular services",1,1797233756
+P01,Blended,166,"7. Closing","Micro-credential: Digital Transformation and Global Governance",1,1797258198
+P02,Blended,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797231888
+P02,Blended,156,"1. Introduction","Expectations survey",1,1797232126
+P05,Blended,170,"3. Explore","Explore: 8 concept cards",1,1797233571
+P02,Blended,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232817
+P02,Blended,157,"2. Engage","Opening question: which public service did you last use online?",1,1797233322
+P02,Blended,158,"3. Explore","Association cloud: digital governance",1,1797233439
+P03,Blended,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797234018
+P02,Blended,170,"3. Explore","Explore: 8 concept cards",1,1797234044
+P02,Blended,171,"3. Explore","Explore: Three levels of change in consular services",1,1797234498
+P02,Blended,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797234861
+P04,Blended,170,"3. Explore","Explore: 8 concept cards",1,1797234258
+P02,Blended,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797235161
+P02,Blended,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797236979
+P02,Blended,174,"4. Explain","Explain: Milestones of global digital governance",1,1797237267
+P02,Blended,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797237641
+P03,Blended,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797234228
+P02,Blended,176,"4. Explain","Explain: The EGDI and its limits",1,1797238051
+P02,Blended,177,"4. Explain","Explain: EU Digital Decade targets",1,1797238296
+P02,Blended,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797238918
+P02,Blended,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797241575
+P02,Blended,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797242439
+P02,Blended,162,"5. Elaborate","In class: guided data exercise (pairs)",1,1797258837
+P02,Blended,163,"5. Elaborate","In class: structured debate",1,1797260979
+P02,Blended,168,"6. Evaluate","Final test: Digital Transformation, Frameworks & Indicators",2,1797262191
+P02,Blended,165,"7. Closing","Results form",1,1797262702
+P02,Blended,166,"7. Closing","Micro-credential: Digital Transformation and Global Governance",1,1797262870
+P03,Blended,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797235592
+P03,Blended,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797231911
+P03,Blended,156,"1. Introduction","Expectations survey",1,1797232101
+P03,Blended,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232563
+P03,Blended,157,"2. Engage","Opening question: which public service did you last use online?",1,1797232952
+P03,Blended,158,"3. Explore","Association cloud: digital governance",1,1797233052
+P03,Blended,174,"4. Explain","Explain: Milestones of global digital governance",1,1797235812
+P03,Blended,170,"3. Explore","Explore: 8 concept cards",1,1797233432
+P03,Blended,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797236055
+P03,Blended,176,"4. Explain","Explain: The EGDI and its limits",1,1797236337
+P03,Blended,177,"4. Explain","Explain: EU Digital Decade targets",1,1797236577
+P03,Blended,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797237022
+P03,Blended,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797239598
+P03,Blended,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797240073
+P03,Blended,162,"5. Elaborate","In class: guided data exercise (pairs)",1,1797252763
+P03,Blended,163,"5. Elaborate","In class: structured debate",1,1797254329
+P03,Blended,168,"6. Evaluate","Final test: Digital Transformation, Frameworks & Indicators",3,1797255082
+P03,Blended,165,"7. Closing","Results form",1,1797255486
+P04,Blended,171,"3. Explore","Explore: Three levels of change in consular services",1,1797234754
+P03,Blended,166,"7. Closing","Micro-credential: Digital Transformation and Global Governance",1,1797255596
+P04,Blended,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797232060
+P04,Blended,156,"1. Introduction","Expectations survey",1,1797232334
+P04,Blended,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232983
+P04,Blended,157,"2. Engage","Opening question: which public service did you last use online?",1,1797233526
+P04,Blended,158,"3. Explore","Association cloud: digital governance",1,1797233659
+P04,Blended,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797235147
+P05,Blended,171,"3. Explore","Explore: Three levels of change in consular services",1,1797233912
+P04,Blended,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797235418
+P04,Blended,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797236978
+P05,Blended,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797231950
+P05,Blended,156,"1. Introduction","Expectations survey",1,1797232178
+P05,Blended,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232648
+P05,Blended,157,"2. Engage","Opening question: which public service did you last use online?",1,1797233024
+P05,Blended,158,"3. Explore","Association cloud: digital governance",1,1797233138
+P05,Blended,176,"4. Explain","Explain: The EGDI and its limits",1,1797237085
+P05,Blended,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797234280
+P05,Blended,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797234568
+P05,Blended,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797236070
+P05,Blended,174,"4. Explain","Explain: Milestones of global digital governance",1,1797236308
+P05,Blended,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797236641
+P05,Blended,177,"4. Explain","Explain: EU Digital Decade targets",1,1797237383
+P05,Blended,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797237832
+P06,MOOC,170,"3. Explore","Explore: 8 concept cards",1,1797233582
+P06,MOOC,171,"3. Explore","Explore: Three levels of change in consular services",1,1797233949
+P06,MOOC,172,"3. Explore","Explore: Two e-government portals - Estonia and Kosovo",1,1797234295
+P06,MOOC,159,"4. Explain","Lecture slides (PDF, 24 slides)",1,1797234497
+P05,Blended,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797240921
+P05,Blended,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797241634
+P06,MOOC,173,"4. Explain","Explain: Interactive lecture (24 slides)",1,1797235922
+P05,Blended,162,"5. Elaborate","In class: guided data exercise (pairs)",1,1797254702
+P05,Blended,163,"5. Elaborate","In class: structured debate",1,1797256592
+P06,MOOC,174,"4. Explain","Explain: Milestones of global digital governance",1,1797236157
+P06,MOOC,175,"4. Explain","Explain: Who governs the digital domain? Actor map",1,1797236430
+P06,MOOC,176,"4. Explain","Explain: The EGDI and its limits",1,1797236837
+P05,Blended,168,"6. Evaluate","Final test: Digital Transformation, Frameworks & Indicators",3,1797257794
+P06,MOOC,177,"4. Explain","Explain: EU Digital Decade targets",1,1797237067
+P05,Blended,165,"7. Closing","Results form",1,1797258319
+P06,MOOC,178,"4. Explain","Explain: Checkpoint (Q4-Q7)",1,1797237609
+P05,Blended,166,"7. Closing","Micro-credential: Digital Transformation and Global Governance",1,1797258468
+P06,MOOC,179,"4. Explain","Explain: eTextbook chapter - Digital Transformation and Global Governance",1,1797240309
+P06,MOOC,155,"1. Introduction","Welcome to Module 3: goal, outcome and completion",1,1797231918
+P06,MOOC,180,"5. Elaborate","Elaborate: Digital by default - who is left out?",1,1797240927
+P06,MOOC,168,"6. Evaluate","Final test: Digital Transformation, Frameworks & Indicators",2,1797247692
+P06,MOOC,156,"1. Introduction","Expectations survey",1,1797232107
+P06,MOOC,169,"2. Engage","Engage: What is digital governance? (warm-up)",1,1797232625
+P06,MOOC,157,"2. Engage","Opening question: which public service did you last use online?",1,1797233046
+P06,MOOC,158,"3. Explore","Association cloud: digital governance",1,1797233160
